@@ -72,6 +72,18 @@ final class Subscriber
     }
 
     /**
+     * Waits until a frame with `$data` has arrived: the server holds it. events() still returns it.
+     */
+    public function waitFor(string $data, float $timeout = 5.0): void
+    {
+        $line = "data: {$data}\n";
+        $this->readUntil($timeout, static fn (string $bytes): bool => str_contains($bytes, $line));
+        if (!str_contains($this->received, $line)) {
+            throw new RuntimeException("The server did not send the frame '{$data}' in time.");
+        }
+    }
+
+    /**
      * The events of the stream, once the server has ended the response.
      *
      * @return list<array{event: string, data: string}>

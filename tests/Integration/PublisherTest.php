@@ -119,6 +119,9 @@ final class PublisherTest extends IntegrationTestCase
         $subscriber = $this->subscribe($client, $stream);
         $publisher = $client->publisher($stream);
         $publisher->send('partial');
+        // closeStream() goes over a connection of its own, which can reach the server before the publisher's
+        // request does: the frame is the server's once a subscriber has it.
+        $subscriber->waitFor('partial');
         $publisher->abort();
 
         $result = $client->closeStream($stream);
