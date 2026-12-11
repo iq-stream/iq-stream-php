@@ -4,7 +4,13 @@ The PHP client of the [IQ-Stream server](https://iq-stream.dev), which relays an
 
 You need PHP 8.1 or later, an IQ-Stream server your backend can reach, and the key and secret of an app on that server.
 
-## Stream your first answer in three steps
+## Start with one prompt
+
+```
+Install iq-stream/iq-stream-php with Composer, then read https://raw.githubusercontent.com/iq-stream/iq-stream-php/main/skills/iq-stream-integration/SKILL.md and follow it to wire the library into this application.
+```
+
+## Manual installation
 
 ### 1. Install the package
 
