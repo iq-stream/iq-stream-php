@@ -26,7 +26,7 @@ use function strlen;
  */
 final class SocketTransport implements Transport
 {
-    private const PACKAGE = 'neuron-core/iq-stream-php';
+    private const PACKAGE = 'iq-stream/iq-stream-php';
 
     /** Printable ASCII without spaces: a token can never break out of its header. */
     private const TOKEN = '/^[!-~]+$/D';

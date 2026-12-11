@@ -25,7 +25,7 @@ final class Ticket implements JsonSerializable
     }
 
     /**
-     * The ticket as the browser client of `@neuron-core/iq-stream` reads it: camelCase keys.
+     * The ticket as the browser client of `@iq-stream/iq-stream` reads it: camelCase keys.
      *
      * @return array{streamId: string, token: string, url: string, expiresAt: int}
      */

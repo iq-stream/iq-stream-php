@@ -9,7 +9,7 @@ You need PHP 8.1 or later, an IQ-Stream server your backend can reach, and the k
 ### 1. Install the package
 
 ```bash
-composer require neuron-core/iq-stream-php
+composer require iq-stream/iq-stream-php
 ```
 
 It has no dependencies. To reach a server over `https://`, PHP needs the `openssl` extension, which most installations have.
@@ -87,10 +87,10 @@ The browser can subscribe before the agent starts or while it runs: the server k
 curl -N "https://<region>.iq-stream.dev/<streamId>?token=<token>"
 ```
 
-In the page, read the ticket with the browser client of [`@neuron-core/iq-stream`](https://www.npmjs.com/package/@neuron-core/iq-stream):
+In the page, read the ticket with the browser client of [`@iq-stream/iq-stream`](https://www.npmjs.com/package/@iq-stream/iq-stream):
 
 ```js
-import { subscribe } from '@neuron-core/iq-stream/client';
+import { subscribe } from '@iq-stream/iq-stream/client';
 
 const ticket = await (await fetch('/chat', { method: 'POST', body })).json();
 

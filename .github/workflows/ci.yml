@@ -14,7 +14,7 @@ concurrency:
 
 env:
   # The server the integration tests run against: they start their own containers of it.
-  IQ_STREAM_TEST_IMAGE: ghcr.io/neuron-core/iq-stream:1
+  IQ_STREAM_TEST_IMAGE: ghcr.io/iq-stream/iq-stream:1
 
 jobs:
   # Style, static analysis and Rector, on the lowest PHP the package supports.

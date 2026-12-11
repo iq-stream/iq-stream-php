@@ -1,5 +1,5 @@
 {
-    "name": "neuron-core/iq-stream-php",
+    "name": "iq-stream/iq-stream-php",
     "description": "IQ-Stream official client library for the PHP ecosystem.",
     "type": "library",
     "minimum-stability": "stable",

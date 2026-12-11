@@ -24,7 +24,7 @@ use function usleep;
  * The real servers the integration tests publish to, started from the server's Docker image: each is the one
  * its environment variable names, else a container of its own on a free port, removed when the tests end.
  *
- *   IQ_STREAM_TEST_IMAGE      the image (default ghcr.io/neuron-core/iq-stream:1), such as one built from the
+ *   IQ_STREAM_TEST_IMAGE      the image (default ghcr.io/iq-stream/iq-stream:1), such as one built from the
  *                             server's Dockerfile to test unreleased behaviour
  *   IQ_STREAM_TEST_URL        a running server with the default settings, instead of a container
  *   IQ_STREAM_TEST_SHORT_URL  a running server with SHORT_SETTINGS, instead of a container
@@ -38,7 +38,7 @@ final class TestServers
     public const APP_SECRET = 'test-app-secret-0123456789abcdef0123';
 
     /** The image CI tests against: the latest 1.x release. */
-    private const IMAGE = 'ghcr.io/neuron-core/iq-stream:1';
+    private const IMAGE = 'ghcr.io/iq-stream/iq-stream:1';
 
     /** Short timeouts and small limits, as the JS and Python clients test with. */
     private const SHORT_SETTINGS = [
